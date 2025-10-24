@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  list-style: none;
+}
+.hero-section{
+  height: 40rem;   
+  width: 100%;  
+  position: relative;          
+}
+.hero-img{  
+  height: 100%;
+  width: 100%;
+}
+.hero-img img{
+   width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+.hero-text{
+  position: absolute;
+  top: 0;             
+  left: 0;     
+  margin:12rem 3rem;      
+  text-align: start;
+  color: white;
+  overflow: hidden;
+}
+.hero-text h2{
+   font-size: 3rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+   line-height: 1.1em; 
+  
+}
+.hero-text span{
+  color:#F97316 ;
+}
+
+.hero-btn{
+  display: flex;      
+  gap: 1rem;                
+  margin-top: 20px; 
+}
+
+.hero-btn button{
+  font-weight: 500;
+  font-size: 0.9rem;
+  font-style: normal;
+  padding: 13px 26px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+
+}
+
+.hero-btn button:first-child {
+  background: #f97316;   
+  color: white;
+}
+
+.hero-btn button:last-child {
+  background: white;
+}
+
+.hero-btn button:hover {
+  transform: scale(1.05);
+  box-shadow: 1px 3px 5px rgba(0,0,0,0.6);  
+}
+
+@media (min-width:0) and (max-width: 480px) { 
+
+  .hero-section{
+  height:20em;            
+}
+.hero-text{    
+  margin: 5em 2em;
+   overflow: hidden;   
+}
+.hero-text h2{
+  font-size: 1.3em ;
+  line-height: 1.2em;
+}
+
+
+.hero-btn{
+  display: flex;      
+  gap: 1rem;                
+  margin-top: 10px; 
+}
+
+.hero-btn button{
+  font-weight: 500;
+  font-size: 0.6em;
+  font-style: normal;
+  padding: 10px 20px;
+
+}
+
+}
+
+/* Medium devices (tablets) */
+@media (min-width:481px) and (max-width: 768px) { 
+.hero-section{
+  height: 30rem;
+}
+.hero-text{
+  margin-top: 9em;
+}
+.hero-text h2{
+  font-size: 2em;
+  line-height: 1.2em;
+}
+.hero-btn button{
+  font-size: 1.2em;
+  padding:10px 20px;
+
+}
+
+}
+
+/* Large devices (desktops) */
+@media (min-width:769px) and (max-width: 992px) {
+  .hero-section{
+    height: 30em;
+  }
+  .hero-text{    
+  margin: 8em 2em; 
+}
+ .hero-text h2{
+  font-size: 2.2em;
+  line-height: 1.2em;
+}
+.hero-btn button{
+  font-size: 1.2rem;
+}
+}
+
+/* Extra large (large desktops) */
+@media (min-width:993px) and (max-width: 1280px) { 
+
+ }

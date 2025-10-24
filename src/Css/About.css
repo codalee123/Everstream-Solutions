@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  list-style: none;
+}
+.about-section{
+  height: max-content;
+  background-color: white;
+  padding: 4em 6em;
+}
+
+.about-container{
+  display: flex;
+  gap: 5rem;
+  position: relative;
+}
+.about-text{
+ max-width: 33rem;
+}
+
+.about-text h3{
+  font-weight: 700;
+  margin-bottom: 1em;
+  font-size: 22px;
+}
+
+.about-text p{
+  line-height: 2em;
+  font-size: 14px;
+  font-weight: 400;
+  color: #4B5563;
+}
+
+.icon-text {
+  display: flex;
+  align-items: center;
+  gap: 11px; 
+  margin-bottom:0.8rem ;
+}
+.icon-text .span-2{
+  font-size: 13px;
+  font-weight: 400;
+  color: #374151;
+  padding-bottom: 0.9rem;
+}
+
+.about-img-container{
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.about-img{
+  position: relative;
+  display: inline-block;
+}
+
+.about-img img{
+  display: block;
+  position: relative;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  z-index: 2;
+}
+.overlay{
+  position: absolute;
+  border-radius: 7px;
+  pointer-events: none;
+}
+
+.overlay-green{
+  z-index: 1;
+  top: -15px;
+  left: -12px;
+  width: 13.9rem;
+  height: 14.3rem;
+  background-color: #dcfce79f;
+}
+
+.overlay-orange{
+  bottom: -20px;
+  right: -11px;
+  width: 13.9rem;
+  height: 14.3rem;
+  background-color: #F973167D;
+  z-index: 3;
+}
+
+@media (min-width:0) and (max-width: 480px) { 
+  .about-img-container{
+    display: none;
+  }
+  .about-section{
+    padding: 2em 1em ;
+  }
+  .about-text h3{
+  font-size: 18px;
+}
+
+.about-text p{
+  font-size: 11px;
+  margin-bottom: 1em;
+}
+
+.icon-text .span-2{
+  font-size: 10.5px;
+  padding: 0;
+}
+.icon-text span img{
+  width: 16px;
+}
+}
+
+/* Medium devices (tablets) */
+@media (min-width:481px) and (max-width: 768px) { 
+  .about-section{
+  padding: 3em 1.5em;
+}
+
+.about-container{
+  gap: 0.5rem;
+}
+.about-text{
+ max-width: 25rem;
+}
+
+.about-text h3{
+  font-size: 18px;
+}
+
+.about-text p{
+  font-size: 10px;
+  margin-bottom: 1em;
+}
+
+.icon-text .span-2{
+  font-size: 10px;
+  padding: 0;
+}
+.icon-text span img{
+  width: 16px;
+}
+
+.about-img-container{
+  padding: 5px;
+}
+
+
+.overlay-green{
+  z-index: 1;
+  top: -15px;
+  left: -12px;
+  width: 6rem;
+  height: 6rem;
+}
+
+.overlay-orange{
+  bottom: -12px;
+  right: -11px;
+  width: 6rem;
+  height: 6rem;
+}
+
+
+}
+
+/* Large devices (desktops) */
+@media (min-width:769px) and (max-width: 992px) { 
+  .about-section{
+  padding: 3em 1.5em;
+}
+
+.about-container{
+  gap: 0.5rem;
+}
+.about-text{
+ max-width: 25rem;
+}
+
+.about-text h3{
+  font-size: 20px;
+}
+
+.about-text p{
+  font-size: 11px;
+  margin-bottom: 1em;
+}
+
+.icon-text .span-2{
+  font-size: 11px;
+  padding: 0;
+}
+.icon-text span img{
+  width: 18px;
+}
+
+.about-img-container{
+  padding: 5px;
+}
+
+
+.overlay-green{
+  z-index: 1;
+  top: -15px;
+  left: -12px;
+  width: 6rem;
+  height: 6rem;
+}
+
+.overlay-orange{
+  bottom: -12px;
+  right: -11px;
+  width: 6rem;
+  height: 6rem;
+  background-color: #F973167D;
+  z-index: 3;
+}
+}
+
+/* Extra large (large desktops) */
+@media (max-width: 1200px) { 
+
+ }
