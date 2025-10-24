@@ -2,7 +2,7 @@ import { useState } from "react"
 import {NavLink} from "react-router-dom"
 import MenuIcon from '../assets/Icons/menu.png'
 import MenuBar from "../Components/MenuBar"
-import '../Css/Navbar.Css'
+import '../Css/Navbar.css'
 const Navbar = () => {
 
    const [isOpen, setIsOpen] = useState(false);
